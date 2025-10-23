@@ -15,10 +15,16 @@ require_once 'includes/db_connection.php';
 require_once 'includes/header.php';
 ?>
 
-<section class="module">
-    <h2 class="titulo-seccion">8. ANÁLISIS EXTERNO MICROENTORNO: MATRIZ DE PORTER</h2>
+<div class="container mt-4">
+    <div class="module-container">
+        <div class="module-header">
+            <h2 class="module-title">8. ANÁLISIS EXTERNO MICROENTORNO: MATRIZ DE PORTER</h2>
+        </div>
 
-    <p>El Modelo de las 5 Fuerzas de Porter estudia un determinado negocio en función de la amenaza de nuevos competidores y productos sustitutivos, así como el poder de negociación de los proveedores y clientes, teniendo en cuenta el grado de competencia del sector. Esto proporciona una clara imagen de la situación competitiva de un mercado en concreto. El conjunto de las cinco fuerzas determina la intensidad competitiva, la rentabilidad del sector y, de forma derivada, las posibilidades futuras de éste. Por ejemplo, si un sector está obteniendo rendimientos escasos, es dudoso que disponga de recursos para financiar el desarrollo de productos sustitutivos dentro del mismo sector.</p>
+        <div class="module-content">
+            <div class="explanation-box p-4 mb-5">
+                <p>El Modelo de las 5 Fuerzas de Porter estudia un determinado negocio en función de la amenaza de nuevos competidores y productos sustitutivos, así como el poder de negociación de los proveedores y clientes, teniendo en cuenta el grado de competencia del sector. Esto proporciona una clara imagen de la situación competitiva de un mercado en concreto. El conjunto de las cinco fuerzas determina la intensidad competitiva, la rentabilidad del sector y, de forma derivada, las posibilidades futuras de éste. Por ejemplo, si un sector está obteniendo rendimientos escasos, es dudoso que disponga de recursos para financiar el desarrollo de productos sustitutivos dentro del mismo sector.</p>
+            </div>
 
 
     <div class="examples-card">
@@ -66,8 +72,10 @@ require_once 'includes/header.php';
         </div>
     </div>
 
-    <h4>Amenaza de nuevos entrantes</h4>
-    <p>La aparición de nuevas empresas en el sector supone un incremento de recursos, de capacidad y, en principio, un intento de obtener una participación en el mercado a costa de otros que ya la tenían. La posibilidad de entrar en un sector depende fundamentalmente de dos factores: la capacidad de reacción de las empresas que ya están (tecnológica, financiera, productiva, etc.) y las denominadas barreras de entrada (obstáculos para el ingreso). Entre las barreras de entrada, las más características son:</p>
+            <div class="examples-card">
+                <div class="examples-header">Amenaza de nuevos entrantes</div>
+                <div class="examples-body">
+                    <p>La aparición de nuevas empresas en el sector supone un incremento de recursos, de capacidad y, en principio, un intento de obtener una participación en el mercado a costa de otros que ya la tenían. La posibilidad de entrar en un sector depende fundamentalmente de dos factores: la capacidad de reacción de las empresas que ya están (tecnológica, financiera, productiva, etc.) y las denominadas barreras de entrada (obstáculos para el ingreso). Entre las barreras de entrada, las más características son:</p>
     <ul>
         <li><strong>Economía de escala:</strong>Reducción de costes unitarios debido al volumen (vinculada a menudo a reducciones por efecto experiencia), como por ejemplo, coches, aviones…</li>
         <li><strong>Grado de diferenciación:</strong>La fidelidad de los clientes obliga a realizar inversiones muy grandes (y arriesgadas) para desalojar al suministrador tradicional. Crítico en los mercados en los que la confianza es fundamental (bancos, farmacéuticas, etc.)</li>
@@ -76,9 +84,13 @@ require_once 'includes/header.php';
         <li><strong>Acceso a los canales de distribución</strong>El control de los canales de distribución puede dificultar seriamente el acceso a un mercado. El canal puede cargar sobreprecios y los competidores bajar los suyos.</li>
         <li><strong>Otros factores:</strong>Dentro de este apartado podemos incluir las patentes, el acceso privilegiado a materias primas, la ubicación, las ayudas gubernamentales, etc.</li>
     </ul>
+                </div>
+            </div>
 
-    <h4>Rivalidad de los competidores</h4>
-    <p>Rivalidad de los competidores. La rivalidad aparece cuando uno o varios competidores sienten la presión o ven la oportunidad de mejorar. El grado de rivalidad depende de una serie de factores estructurales, entre los que podemos destacar:</p>
+            <div class="examples-card">
+                <div class="examples-header">Rivalidad de los competidores</div>
+                <div class="examples-body">
+                    <p>Rivalidad de los competidores. La rivalidad aparece cuando uno o varios competidores sienten la presión o ven la oportunidad de mejorar. El grado de rivalidad depende de una serie de factores estructurales, entre los que podemos destacar:</p>
     <ul>
         <li><strong>Gran número de competidores, o competidores muy equilibrados.</strong> ...</li>
         <li><strong>Crecimiento lento del mercado:</strong>Cuando los mercados se estancan, la única forma de mejorar los resultados propios es arrebatar cuota a la competencia.</li>
@@ -87,12 +99,20 @@ require_once 'includes/header.php';
         <li><strong>Intereses estratégicos:</strong>En determinados mercados, puede ocurrir que varias empresas importantes intenten, de forma simultánea, establecer una posición sólida y utilicen para ello recursos desproporcionados.</li>
         <li><strong>Barreras de salida:</strong>Cuando los competidores tienen dificultades para salir de un mercado que ha perdido interés, mantendrán una intensidad competitiva alta, si las barreras de salida son importantes. Entre las barreras de salida podemos destacar los activos especializados, los costes fijos de salida, las restricciones sociales o las barreras emocionales.</li>
     </ul>
+                </div>
+            </div>
 
-    <h4>Presión de los productos sustitutivos</h4>
-    <p>El nivel de precio/calidad de los productos sustitutivos limita el nivel de precios de la industria. Los productos sustitutivos pueden ser fabricados por empresas pertenecientes o ajenas al sector (situación peligrosa). Las empresas del sector pueden reaccionar en bloque, no hacerlo en absoluto, o cambiar de necesidad satisfecha adaptando el producto (un crucero no puede competir con el avión en el transporte de viajeros, pero es un medio de vacaciones de lujo inigualable). Desde la óptica estratégica, hay que prestar mucha atención a los “sustitutivos no evidentes” (ejemplo, videoconferencia contra hotel más avión).</p>
+            <div class="examples-card">
+                <div class="examples-header">Presión de los productos sustitutivos</div>
+                <div class="examples-body">
+                    <p>El nivel de precio/calidad de los productos sustitutivos limita el nivel de precios de la industria. Los productos sustitutivos pueden ser fabricados por empresas pertenecientes o ajenas al sector (situación peligrosa). Las empresas del sector pueden reaccionar en bloque, no hacerlo en absoluto, o cambiar de necesidad satisfecha adaptando el producto (un crucero no puede competir con el avión en el transporte de viajeros, pero es un medio de vacaciones de lujo inigualable). Desde la óptica estratégica, hay que prestar mucha atención a los "sustitutivos no evidentes" (ejemplo, videoconferencia contra hotel más avión).</p>
+                </div>
+            </div>
 
-    <h4>Poder de negociación de los compradores/clientes</h4>
-    <p>Los compradores fuerzan los precios a la baja y la calidad al alza, en perjuicio del beneficio de la industria. Su poder aumenta si:</p>
+            <div class="examples-card">
+                <div class="examples-header">Poder de negociación de los compradores/clientes</div>
+                <div class="examples-body">
+                    <p>Los compradores fuerzan los precios a la baja y la calidad al alza, en perjuicio del beneficio de la industria. Su poder aumenta si:</p>
     <ul>
         <li>Están concentrados, o compran grandes volúmenes relativos.</li>
         <li>El coste de la materia prima es importante.</li>
@@ -102,9 +122,13 @@ require_once 'includes/header.php';
         <li>Tienen información total.</li>
         <li>La calidad no es importante.</li>
     </ul>
+                </div>
+            </div>
 
-    <h4>Poder de negociación de los proveedores</h4>
-    <p>Los proveedores poderosos pueden amenazar con subir los precios y/o disminuir la calidad. Las empresas del sector pueden ver disminuidos sus beneficios si no consiguen repercutir los incrementos al consumidor final. Su poder aumenta si:</p>
+            <div class="examples-card">
+                <div class="examples-header">Poder de negociación de los proveedores</div>
+                <div class="examples-body">
+                    <p>Los proveedores poderosos pueden amenazar con subir los precios y/o disminuir la calidad. Las empresas del sector pueden ver disminuidos sus beneficios si no consiguen repercutir los incrementos al consumidor final. Su poder aumenta si:</p>
     <ul>
         <li>Están más concentrados que el sector que compra.</li>
         <li>No compiten con sustitutivos.</li>
@@ -113,15 +137,19 @@ require_once 'includes/header.php';
         <li>El producto está diferenciado.</li>
         <li>Representan una amenaza de integración.</li>
     </ul>
+                </div>
+            </div>
 
-    <p class="conclusion"><em>Según Porter, estas fuerzas se encuentran en interacción y cambio permanente. Nuestro objetivo será situar a nuestra empresa en una posición en la que se pueda defender de las amenazas que las fuerzas competitivas plantean.</em></p>
+            <p class="conclusion"><em>Según Porter, estas fuerzas se encuentran en interacción y cambio permanente. Nuestro objetivo será situar a nuestra empresa en una posición en la que se pueda defender de las amenazas que las fuerzas competitivas plantean.</em></p>
 
-    <div class="d-flex justify-content-between mt-4">
-            <a href="autodiagnostico_bdcg.php" class="btn btn-nav">&laquo; Autodiagnostico BCG</a>
-            <a href="dashboard.php" class="btn btn-nav-outline">Volver al Índice</a>
-            <a href="matriz_came.php" class="btn btn-save">Siguiente: Matriz Came &raquo;</a>
+            <div class="d-flex justify-content-between mt-4">
+                <a href="autodiagnostico_bdcg.php" class="btn btn-nav">&laquo; Autodiagnostico BCG</a>
+                <a href="dashboard.php" class="btn btn-nav-outline">Volver al Índice</a>
+                <a href="matriz_came.php" class="btn btn-save">Siguiente: Matriz Came &raquo;</a>
+            </div>
+        </div>
     </div>
-</section>
+</div>
 
 <style>
     /* =================================================== */
